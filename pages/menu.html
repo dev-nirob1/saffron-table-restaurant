@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Saffron Table</title>
+  <meta name="description" content="Starters, river fish, rice and curries, sweets and drinks at Saffron Table.">
+  <meta name="theme-color" content="#2B1F18">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Fraunces (headings), Hanken Grotesk (text), Noto Sans Bengali (Bengali dish names), JetBrains Mono (prices) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons (Font Awesome) and scroll animations (AOS) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <!-- Tailwind. PREVIEW MODE uses the Play CDN (the next two lines).
+       When you switch to the Tailwind CLI (see README.md): delete those two lines and un-comment the compiled stylesheet below. -->
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+  <!-- <link rel="stylesheet" href="../assets/css/tailwind.css"> -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar">
+    <div class="wrap flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-2.5">
+      <p class="flex flex-wrap items-center gap-x-6 gap-y-1">
+        <a href="tel:+8801700000000"><i class="fa-solid fa-phone mr-2 text-pri"></i>+880 1700 000000</a>
+        <span class="hidden sm:inline"><i class="fa-regular fa-clock mr-2 text-pri"></i>Open daily from 12:00 pm to 11:00 pm</span>
+      </p>
+      <div class="soc"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <nav class="wrap flex flex-wrap items-center justify-between py-3.5" aria-label="Main">
+      <a href="../index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+
+      <div class="flex items-center gap-3 lg:hidden">
+        <a href="cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a>
+        <button type="button" class="hs-collapse-toggle icon-btn" id="nav-toggle" data-hs-collapse="#nav-menu" aria-controls="nav-menu" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+      </div>
+
+      <div id="nav-menu" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow lg:block lg:basis-auto lg:grow-0">
+        <ul class="flex flex-col py-4 lg:flex-row lg:items-center lg:py-0 list-none m-0 p-0">
+          <li><a class="nav-a" href="../index.html">Home</a></li>
+          <li><a class="nav-a is-active" href="menu.html">Menu</a></li>
+          <li><a class="nav-a" href="about.html">About</a></li>
+          <li><a class="nav-a" href="gallery.html">Gallery</a></li>
+          <li><a class="nav-a" href="blog.html">Blog</a></li>
+          <li><a class="nav-a" href="reservations.html">Reservations</a></li>
+          <li class="hidden lg:block ml-3"><a href="cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a></li>
+          <li class="mt-4 lg:mt-0 lg:ml-4"><a class="btn btn-pri btn-sm w-full lg:w-auto" href="contact.html">Contact us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ PAGE BANNER ============ -->
+    <section class="banner">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=75&w=1800" alt="" onerror="this.remove()">
+      <div class="wrap">
+        <h1 class="text-5xl sm:text-6xl" data-aos="fade-up">Our menu</h1>
+        <p class="lead mt-5 max-w-xl mx-auto text-white" data-aos="fade-up" data-aos-delay="100">Dishes are made to share. Order a few, add rice and pass the plates around.</p>
+        <ol class="crumbs" data-aos="fade-up" data-aos-delay="200"><li><a href="../index.html">Home</a></li><li aria-current="page">Menu</li></ol>
+      </div>
+    </section>
+
+    <section class="sec sec-white" id="starters">
+      <div class="wrap">
+        <div class="menu-head" data-aos="fade-up"><i class="fa-solid fa-bowl-food"></i><div><h2 class="text-4xl">Starters</h2><p class="text-mute mt-1">Fried, crisp and meant for sharing.</p></div></div>
+        <div class="mlist"><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&q=75&w=200" alt="Beguni" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Beguni</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳160</span></span></div><p>Aubergine slices in a spiced gram-flour batter, fried until the edges shatter.</p><a class="mi-add" href="cart.html" aria-label="Add Beguni to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=75&w=200" alt="Kachki bhorta" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Kachki bhorta</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳320</span></span></div><p>Tiny silver fish mashed with raw chilli, red onion and mustard oil.</p><a class="mi-add" href="cart.html" aria-label="Add Kachki bhorta to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=75&w=200" alt="Piyaju" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Piyaju</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳140</span></span></div><p>Lentil and onion fritters with a sharp green chilli chutney.</p><a class="mi-add" href="cart.html" aria-label="Add Piyaju to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&q=75&w=200" alt="Dhaka-style fuchka" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Dhaka-style fuchka</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳180</span></span></div><p>Crisp shells, chickpeas and tamarind water. Six to a plate.</p><a class="mi-add" href="cart.html" aria-label="Add Dhaka-style fuchka to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=75&w=200" alt="Chicken jhal fry" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Chicken jhal fry</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳280</span></span></div><p>Pan-fried chicken tossed with onion, tomato and green chilli.</p><a class="mi-add" href="cart.html" aria-label="Add Chicken jhal fry to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=75&w=200" alt="Egg devil" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Egg devil</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳150</span></span></div><p>A boiled egg wrapped in spiced mash and crumbed until golden.</p><a class="mi-add" href="cart.html" aria-label="Add Egg devil to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div></div>
+      </div>
+    </section>
+
+    <section class="sec sec-soft" id="fish">
+      <div class="wrap">
+        <div class="menu-head" data-aos="fade-up"><i class="fa-solid fa-fish"></i><div><h2 class="text-4xl">River fish</h2><p class="text-mute mt-1">Bought at the morning landing and cooked the same day.</p></div></div>
+        <div class="mlist"><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=75&w=200" alt="Shorshe ilish" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Shorshe ilish</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳1,450</span></span></div><p>Hilsa steamed in a mustard and green chilli paste, wrapped in banana leaf.</p><a class="mi-add" href="cart.html" aria-label="Add Shorshe ilish to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=75&w=200" alt="Ilish bhapa" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Ilish bhapa</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳1,380</span></span></div><p>Hilsa steamed with grated coconut, mustard oil and turmeric.</p><a class="mi-add" href="cart.html" aria-label="Add Ilish bhapa to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&q=75&w=200" alt="Rui kalia" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Rui kalia</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳720</span></span></div><p>Rohu in a rich ginger and onion gravy, finished with ghee.</p><a class="mi-add" href="cart.html" aria-label="Add Rui kalia to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&q=75&w=200" alt="Chingri malaikari" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Chingri malaikari</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳980</span></span></div><p>River prawns simmered in coconut milk with whole spices.</p><a class="mi-add" href="cart.html" aria-label="Add Chingri malaikari to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=75&w=200" alt="Koi bhuna" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Koi bhuna</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳560</span></span></div><p>Climbing perch fried, then cooked dry with onion and garlic.</p><a class="mi-add" href="cart.html" aria-label="Add Koi bhuna to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=75&w=200" alt="Pabda jhal" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Pabda jhal</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳640</span></span></div><p>Soft pabda fish in a thin, fiery gravy with nigella seeds.</p><a class="mi-add" href="cart.html" aria-label="Add Pabda jhal to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div></div>
+      </div>
+    </section>
+
+    <section class="sec sec-white" id="mains">
+      <div class="wrap">
+        <div class="menu-head" data-aos="fade-up"><i class="fa-solid fa-bowl-rice"></i><div><h2 class="text-4xl">Rice and curries</h2><p class="text-mute mt-1">Slow pots, dry bhunas and plenty of rice.</p></div></div>
+        <div class="mlist"><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=75&w=200" alt="Kacchi biryani" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Kacchi biryani</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳650</span></span></div><p>Mutton and rice cooked together in a sealed pot, opened at your table.</p><a class="mi-add" href="cart.html" aria-label="Add Kacchi biryani to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&q=75&w=200" alt="Shuki bhuna" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Shuki bhuna</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳420</span></span></div><p>Dried fish fried with onion, garlic and chilli. Strong, salty and worth it.</p><a class="mi-add" href="cart.html" aria-label="Add Shuki bhuna to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=75&w=200" alt="Shobji bhaji" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Shobji bhaji</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳240</span></span></div><p>Seasonal vegetables stir-fried with panch phoron.</p><a class="mi-add" href="cart.html" aria-label="Add Shobji bhaji to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&q=75&w=200" alt="Masoor dal" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Masoor dal</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳180</span></span></div><p>Red lentils tempered with garlic and dried chilli.</p><a class="mi-add" href="cart.html" aria-label="Add Masoor dal to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=75&w=200" alt="Beef bhuna" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Beef bhuna</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳620</span></span></div><p>Slow-cooked until the gravy clings to the meat. Best with plain rice.</p><a class="mi-add" href="cart.html" aria-label="Add Beef bhuna to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&q=75&w=200" alt="Steamed rice" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Steamed rice</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳60</span></span></div><p>Fragrant short-grain rice, refilled until you say stop.</p><a class="mi-add" href="cart.html" aria-label="Add Steamed rice to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div></div>
+      </div>
+    </section>
+
+    <section class="sec sec-soft" id="sweets">
+      <div class="wrap">
+        <div class="menu-head" data-aos="fade-up"><i class="fa-solid fa-cookie-bite"></i><div><h2 class="text-4xl">Sweets</h2><p class="text-mute mt-1">Set by hand and finished with date molasses.</p></div></div>
+        <div class="mlist"><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=75&w=200" alt="Mishti doi" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Mishti doi</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳180</span></span></div><p>Sweet set yoghurt, caramelised and cooled in a clay pot.</p><a class="mi-add" href="cart.html" aria-label="Add Mishti doi to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&q=75&w=200" alt="Rasmalai" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Rasmalai</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳220</span></span></div><p>Soft cheese dumplings in cardamom milk.</p><a class="mi-add" href="cart.html" aria-label="Add Rasmalai to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=75&w=200" alt="Payesh" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Payesh</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳200</span></span></div><p>Rice pudding with date molasses and a bay leaf.</p><a class="mi-add" href="cart.html" aria-label="Add Payesh to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&q=75&w=200" alt="Pitha plate" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Pitha plate</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳260</span></span></div><p>Three rice-flour cakes of the season, with khejur gur.</p><a class="mi-add" href="cart.html" aria-label="Add Pitha plate to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div></div>
+      </div>
+    </section>
+
+    <section class="sec sec-white" id="drinks">
+      <div class="wrap">
+        <div class="menu-head" data-aos="fade-up"><i class="fa-solid fa-mug-hot"></i><div><h2 class="text-4xl">Drinks</h2><p class="text-mute mt-1">Cooling, sour and cardamom-sweet.</p></div></div>
+        <div class="mlist"><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&q=75&w=200" alt="Borhani" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Borhani</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳120</span></span></div><p>Salted mint and yoghurt drink. The classic partner to biryani.</p><a class="mi-add" href="cart.html" aria-label="Add Borhani to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=75&w=200" alt="Gondhoraj lemonade" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Gondhoraj lemonade</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳140</span></span></div><p>Fragrant gondhoraj lime, sugar and soda over ice.</p><a class="mi-add" href="cart.html" aria-label="Add Gondhoraj lemonade to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=75&w=200" alt="Mango lassi" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Mango lassi</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳160</span></span></div><p>Thick mango and yoghurt, lightly salted.</p><a class="mi-add" href="cart.html" aria-label="Add Mango lassi to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&q=75&w=200" alt="Cardamom cha" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Cardamom cha</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳80</span></span></div><p>Strong milk tea with crushed cardamom.</p><a class="mi-add" href="cart.html" aria-label="Add Cardamom cha to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div></div>
+      </div>
+    </section>
+
+    <!-- ============ COMMON CTA ============ -->
+    <section class="cta">
+      <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&q=75&w=1800" alt="" loading="lazy" onerror="this.remove()">
+      <div class="wrap" data-aos="fade-up">
+        <p class="kicker center on-dark">Reservations and enquiries</p>
+        <h2 class="text-4xl sm:text-6xl max-w-3xl mx-auto mt-5 leading-tight">Hungry? There is always a seat at our table</h2>
+        <p class="lead mt-6 max-w-xl mx-auto text-white">Book ahead for Friday dinner, or call us and we will find you a spot.</p>
+        <div class="mt-10 flex flex-wrap gap-4 justify-center">
+          <a class="btn btn-pri" href="reservations.html">Book a table <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="btn btn-line" href="contact.html">Contact us</a>
+        </div>
+        <p class="mt-8 font-display text-2xl text-pri"><i class="fa-solid fa-phone mr-3 text-xl"></i>+880 1700 000000</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <a href="../index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+        <p class="mt-5 text-white/70 leading-relaxed max-w-xs">Slow curries, river fish and rice by the pot. Bengali home cooking in the heart of Dhanmondi since 2017.</p>
+        <div class="soc mt-6"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></div>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul class="space-y-3 list-none p-0 m-0">
+          <li><a class="fl" href="../index.html">Home</a></li><li><a class="fl" href="menu.html">Menu</a></li><li><a class="fl" href="about.html">About us</a></li>
+          <li><a class="fl" href="gallery.html">Gallery</a></li><li><a class="fl" href="blog.html">Blog</a></li><li><a class="fl" href="reservations.html">Reservations</a></li><li><a class="fl" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <ul class="space-y-3 list-none p-0 m-0 text-white/75">
+          <li class="flex justify-between gap-4"><span>Saturday to Thursday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 to 3:30 pm<br>7:00 to 11:00 pm</li>
+          <li class="flex justify-between gap-4 pt-1"><span>Friday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 pm to 11:00 pm</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="space-y-4 list-none p-0 m-0 text-white/75">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-pri mt-1.5"></i><span>House 12, Road 4<br>Dhanmondi, Dhaka 1205</span></li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-pri mt-1.5"></i><a class="fl" href="tel:+8801700000000">+880 1700 000000</a></li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-pri mt-1.5"></i><a class="fl" href="mailto:hello@saffrontable.example">hello@saffrontable.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="wrap py-6 flex flex-col sm:flex-row gap-3 justify-between items-center text-sm text-white/60">
+        <p>&copy; 2026 Saffron Table. All rights reserved.</p>
+        <p class="credit">Design and developed by <a href="#">WT Genious</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Preline JS (sliders, accordion, mobile menu). After npm install you can use ../node_modules/preline/dist/preline.js instead. -->
+  <script src="https://cdn.jsdelivr.net/npm/preline@2.5.1/dist/preline.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

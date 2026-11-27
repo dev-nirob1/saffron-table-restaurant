@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saffron Table | Bengali kitchen in Dhanmondi, Dhaka</title>
+  <meta name="description" content="Mustard hilsa, sealed-pot biryani and slow curries in Dhanmondi, Dhaka. Book a table at Saffron Table.">
+  <meta name="theme-color" content="#2B1F18">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Fraunces (headings), Hanken Grotesk (text), Noto Sans Bengali (Bengali dish names), JetBrains Mono (prices) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons (Font Awesome) and scroll animations (AOS) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <!-- Tailwind. PREVIEW MODE uses the Play CDN (the next two lines).
+       When you switch to the Tailwind CLI (see README.md): delete those two lines and un-comment the compiled stylesheet below. -->
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <!-- <link rel="stylesheet" href="assets/css/tailwind.css"> -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar">
+    <div class="wrap flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-2.5">
+      <p class="flex flex-wrap items-center gap-x-6 gap-y-1">
+        <a href="tel:+8801700000000"><i class="fa-solid fa-phone mr-2 text-pri"></i>+880 1700 000000</a>
+        <span class="hidden sm:inline"><i class="fa-regular fa-clock mr-2 text-pri"></i>Open daily from 12:00 pm to 11:00 pm</span>
+      </p>
+      <div class="soc"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <nav class="wrap flex flex-wrap items-center justify-between py-3.5" aria-label="Main">
+      <a href="index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+
+      <div class="flex items-center gap-3 lg:hidden">
+        <a href="pages/cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a>
+        <button type="button" class="hs-collapse-toggle icon-btn" id="nav-toggle" data-hs-collapse="#nav-menu" aria-controls="nav-menu" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+      </div>
+
+      <div id="nav-menu" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow lg:block lg:basis-auto lg:grow-0">
+        <ul class="flex flex-col py-4 lg:flex-row lg:items-center lg:py-0 list-none m-0 p-0">
+          <li><a class="nav-a is-active" href="index.html">Home</a></li>
+          <li><a class="nav-a" href="pages/menu.html">Menu</a></li>
+          <li><a class="nav-a" href="pages/about.html">About</a></li>
+          <li><a class="nav-a" href="pages/gallery.html">Gallery</a></li>
+          <li><a class="nav-a" href="pages/blog.html">Blog</a></li>
+          <li><a class="nav-a" href="pages/reservations.html">Reservations</a></li>
+          <li class="hidden lg:block ml-3"><a href="pages/cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a></li>
+          <li class="mt-4 lg:mt-0 lg:ml-4"><a class="btn btn-pri btn-sm w-full lg:w-auto" href="pages/contact.html">Contact us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO SLIDER (Preline carousel) ============ -->
+    <section aria-label="Featured">
+      <div data-hs-carousel='{"loadingClasses":"opacity-0","isAutoPlay":true,"speed":6000,"isInfiniteLoop":true}' class="relative">
+        <div class="hs-carousel hero-car relative overflow-hidden w-full bg-ink">
+          <div class="hs-carousel-body absolute top-0 bottom-0 start-0 flex flex-nowrap transition-transform duration-700 opacity-0">
+            
+            <div class="hs-carousel-slide"><div class="hero-slide"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=75&w=1800" alt="" onerror="this.remove()">
+              <div class="wrap px-16 md:px-5"><div class="max-w-xl">
+                <p class="kicker on-dark">Dhanmondi, Dhaka</p>
+                <h1 class="text-5xl sm:text-6xl xl:text-7xl text-white mt-5 leading-[1.04]">Hilsa, rice and the river on your table</h1>
+                <p class="lead mt-6 text-white">Mustard hilsa steamed in banana leaf, slow curries and rice by the pot. Come hungry.</p>
+                <div class="mt-9 flex flex-wrap gap-4"><a class="btn btn-pri" href="pages/menu.html">Order now <i class="fa-solid fa-bag-shopping"></i></a><a class="btn btn-line" href="pages/reservations.html">Book a table</a></div>
+              </div></div></div></div>
+            
+            <div class="hs-carousel-slide"><div class="hero-slide"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=75&w=1800" alt="" loading="lazy" onerror="this.remove()">
+              <div class="wrap px-16 md:px-5"><div class="max-w-xl">
+                <p class="kicker on-dark">Sealed-pot biryani</p>
+                <h1 class="text-5xl sm:text-6xl xl:text-7xl text-white mt-5 leading-[1.04]">Mutton and rice, cooked as one</h1>
+                <p class="lead mt-6 text-white">We seal the pot in the kitchen and break the seal at your table, so the first breath is yours.</p>
+                <div class="mt-9 flex flex-wrap gap-4"><a class="btn btn-pri" href="pages/menu.html">Order now <i class="fa-solid fa-bag-shopping"></i></a><a class="btn btn-line" href="pages/about.html">Our story</a></div>
+              </div></div></div></div>
+            
+            <div class="hs-carousel-slide"><div class="hero-slide"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=75&w=1800" alt="" loading="lazy" onerror="this.remove()">
+              <div class="wrap px-16 md:px-5"><div class="max-w-xl">
+                <p class="kicker on-dark">Friday family lunch</p>
+                <h1 class="text-5xl sm:text-6xl xl:text-7xl text-white mt-5 leading-[1.04]">Plates in the middle, rice until you stop</h1>
+                <p class="lead mt-6 text-white">A long table, a loud room and fish that came in this morning. Bring everyone.</p>
+                <div class="mt-9 flex flex-wrap gap-4"><a class="btn btn-pri" href="pages/reservations.html">Book a table <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line" href="pages/contact.html">Contact us</a></div>
+              </div></div></div></div>
+          </div>
+        </div>
+        <button type="button" class="hs-carousel-prev car-btn side-btn side-prev" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+        <button type="button" class="hs-carousel-next car-btn side-btn side-next" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="hs-carousel-pagination dots hero-car-dots"><span></span><span></span><span></span></div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES (colour slides in on hover) ============ -->
+    <section class="sec-white pt-16 pb-4 sm:pt-20">
+      <div class="wrap">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 pl-px">
+          <article class="fx" data-aos="fade-up" data-aos-delay="0"><span class="num" aria-hidden="true">01</span><i class="ic fa-solid fa-fish" aria-hidden="true"></i><h3 class="text-2xl">Landed this morning</h3><p class="mt-3 leading-relaxed">Hilsa and rohu come from the 5 am landing and are cooked the same day. Never frozen.</p><a class="go" href="pages/about.html">Read more <i class="fa-solid fa-arrow-right"></i></a></article><article class="fx" data-aos="fade-up" data-aos-delay="100"><span class="num" aria-hidden="true">02</span><i class="ic fa-solid fa-mortar-pestle" aria-hidden="true"></i><h3 class="text-2xl">Ground in-house</h3><p class="mt-3 leading-relaxed">Fourteen spices milled on site every week and mustard oil pressed in small batches.</p><a class="go" href="pages/about.html">Read more <i class="fa-solid fa-arrow-right"></i></a></article><article class="fx" data-aos="fade-up" data-aos-delay="200"><span class="num" aria-hidden="true">03</span><i class="ic fa-solid fa-fire-flame-curved" aria-hidden="true"></i><h3 class="text-2xl">Cooked slowly</h3><p class="mt-3 leading-relaxed">Sealed pots, banana leaf and low heat. Good curries cannot be hurried.</p><a class="go" href="pages/about.html">Read more <i class="fa-solid fa-arrow-right"></i></a></article><article class="fx" data-aos="fade-up" data-aos-delay="300"><span class="num" aria-hidden="true">04</span><i class="ic fa-solid fa-utensils" aria-hidden="true"></i><h3 class="text-2xl">Made to share</h3><p class="mt-3 leading-relaxed">Plates land in the middle of the table and rice is refilled until you stop.</p><a class="go" href="pages/about.html">Read more <i class="fa-solid fa-arrow-right"></i></a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT (headline + arch photo triptych) ============ -->
+    <section class="sec sec-soft">
+      <div class="wrap">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-16 items-end">
+          <div class="lg:col-span-7" data-aos="fade-up"><p class="kicker">About us</p><h2 class="text-4xl sm:text-6xl mt-4 leading-[1.05]">One pot of fish, a lot of rice, and nine years of Fridays</h2></div>
+          <div class="lg:col-span-5" data-aos="fade-up" data-aos-delay="100"><p class="lead">Saffron Table began as a Friday lunch for friends in a rented courtyard. The fish still comes first. Everything else grew around one rule: we cook what the river gave us that morning.</p>
+            <div class="mt-7 flex flex-wrap items-center gap-4"><a class="btn btn-dark" href="pages/about.html">Our story <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-line-dark" href="tel:+8801700000000"><i class="fa-solid fa-phone"></i> +880 1700 000000</a></div></div>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-6 mt-14 items-start">
+          <div class="ph arch zoom order-1 lg:col-span-3" style="aspect-ratio:3/4.3" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=75&w=700" alt="Inside the dining room" loading="lazy" onerror="this.remove()"></div>
+          <figure class="ph zoom rounded-3xl m-0 col-span-2 order-3 lg:order-2 lg:col-span-6" style="aspect-ratio:16/11" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=75&w=1100" alt="Cooking on the line" loading="lazy" onerror="this.remove()">
+            <figcaption class="absolute left-4 right-4 bottom-4 sm:right-auto sm:max-w-xs bg-white rounded-2xl p-5"><p class="font-display text-lg leading-snug m-0">&ldquo;We cook what the river gave us that morning.&rdquo;</p><span class="block mt-2 text-sm text-mute">Rafiq Ahmed &middot; Head chef</span></figcaption></figure>
+          <div class="ph arch zoom order-2 lg:order-3 lg:col-span-3 lg:mt-16" style="aspect-ratio:3/4.3" data-aos="fade-up" data-aos-delay="200"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&q=75&w=700" alt="Curries on the table" loading="lazy" onerror="this.remove()"></div>
+        </div>
+
+        <ul class="grid sm:grid-cols-3 gap-6 mt-14 list-none p-0" data-aos="fade-up">
+          <li class="about-pt"><i class="fa-solid fa-fish"></i><span><b class="block text-lg">Fresh fish, every morning</b><span class="text-mute">Bought at the landing, cooked the same day.</span></span></li>
+          <li class="about-pt"><i class="fa-solid fa-mortar-pestle"></i><span><b class="block text-lg">Spices ground in-house</b><span class="text-mute">Fourteen spices, milled every week.</span></span></li>
+          <li class="about-pt"><i class="fa-solid fa-house-chimney"></i><span><b class="block text-lg">Recipes from home kitchens</b><span class="text-mute">Written down by the cooks who grew up on them.</span></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ MOST LOVED (Preline carousel) ============ -->
+    <section class="sec sec-white">
+      <div class="wrap">
+        <div class="text-center max-w-2xl mx-auto mb-6" data-aos="fade-up"><p class="kicker center">Most loved</p><h2 class="text-4xl sm:text-5xl mt-4">Dishes our tables keep asking for</h2></div>
+        <div data-hs-carousel='{"loadingClasses":"opacity-0","isInfiniteLoop":true,"slidesQty":{"xs":1,"md":2,"lg":3}}' class="relative -mx-3" data-aos="fade-up">
+          <div class="hs-carousel relative overflow-hidden w-full h-[26.5rem]">
+            <div class="hs-carousel-body absolute top-0 bottom-0 start-0 flex flex-nowrap transition-transform duration-700 opacity-0">
+              <div class="hs-carousel-slide"><div class="pc-wrap px-3"><article class="pc"><div class="dish ph"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=75&w=500" alt="Shorshe ilish" loading="lazy" onerror="this.remove()"></div><div class="meta"><span><i class="fa-solid fa-star"></i>4.9</span><span><i class="fa-regular fa-clock"></i>25 min</span></div><h3>Shorshe ilish</h3><p>Hilsa steamed in a mustard and green chilli paste, wrapped in banana leaf.</p><div class="foot"><span class="price"><span class="mono">৳1,450</span></span><a class="add-btn" href="pages/cart.html" aria-label="Add Shorshe ilish to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></article></div></div><div class="hs-carousel-slide"><div class="pc-wrap px-3"><article class="pc"><div class="dish ph"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=75&w=500" alt="Kacchi biryani" loading="lazy" onerror="this.remove()"></div><div class="meta"><span><i class="fa-solid fa-star"></i>4.8</span><span><i class="fa-regular fa-clock"></i>40 min</span></div><h3>Kacchi biryani</h3><p>Mutton and rice cooked together in a sealed pot, opened at your table.</p><div class="foot"><span class="price"><span class="mono">৳650</span></span><a class="add-btn" href="pages/cart.html" aria-label="Add Kacchi biryani to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></article></div></div><div class="hs-carousel-slide"><div class="pc-wrap px-3"><article class="pc"><div class="dish ph"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&q=75&w=500" alt="Chingri malaikari" loading="lazy" onerror="this.remove()"></div><div class="meta"><span><i class="fa-solid fa-star"></i>4.9</span><span><i class="fa-regular fa-clock"></i>30 min</span></div><h3>Chingri malaikari</h3><p>River prawns simmered in coconut milk with whole spices.</p><div class="foot"><span class="price"><span class="mono">৳980</span></span><a class="add-btn" href="pages/cart.html" aria-label="Add Chingri malaikari to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></article></div></div><div class="hs-carousel-slide"><div class="pc-wrap px-3"><article class="pc"><div class="dish ph"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=75&w=500" alt="Mishti doi" loading="lazy" onerror="this.remove()"></div><div class="meta"><span><i class="fa-solid fa-star"></i>4.7</span><span><i class="fa-regular fa-clock"></i>5 min</span></div><h3>Mishti doi</h3><p>Sweet set yoghurt, caramelised and cooled in a clay pot.</p><div class="foot"><span class="price"><span class="mono">৳180</span></span><a class="add-btn" href="pages/cart.html" aria-label="Add Mishti doi to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></article></div></div><div class="hs-carousel-slide"><div class="pc-wrap px-3"><article class="pc"><div class="dish ph"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&q=75&w=500" alt="Rui kalia" loading="lazy" onerror="this.remove()"></div><div class="meta"><span><i class="fa-solid fa-star"></i>4.8</span><span><i class="fa-regular fa-clock"></i>30 min</span></div><h3>Rui kalia</h3><p>Rohu in a rich ginger and onion gravy, finished with ghee.</p><div class="foot"><span class="price"><span class="mono">৳720</span></span><a class="add-btn" href="pages/cart.html" aria-label="Add Rui kalia to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></article></div></div><div class="hs-carousel-slide"><div class="pc-wrap px-3"><article class="pc"><div class="dish ph"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=75&w=500" alt="Beef bhuna" loading="lazy" onerror="this.remove()"></div><div class="meta"><span><i class="fa-solid fa-star"></i>4.8</span><span><i class="fa-regular fa-clock"></i>35 min</span></div><h3>Beef bhuna</h3><p>Slow-cooked until the gravy clings to the meat. Best with plain rice.</p><div class="foot"><span class="price"><span class="mono">৳620</span></span><a class="add-btn" href="pages/cart.html" aria-label="Add Beef bhuna to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></article></div></div>
+            </div>
+          </div>
+          <button type="button" class="hs-carousel-prev car-btn light side-btn side-prev" aria-label="Previous dishes"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="hs-carousel-next car-btn light side-btn side-next" aria-label="Next dishes"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROMOS ============ -->
+    <section class="sec-soft py-16 sm:py-24">
+      <div class="wrap grid gap-6 md:grid-cols-2">
+        <article class="promo" data-aos="fade-right"><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=75&w=900" alt="" loading="lazy" onerror="this.remove()"><div><span class="tag-pill">This week</span><h2 class="text-3xl sm:text-4xl mt-4">Hilsa feast for two</h2><p class="mt-3 text-white/85 leading-relaxed">Shorshe ilish, kachki bhorta, vegetables, dal, rice and a pot of mishti doi.</p><p class="mt-4 font-display text-3xl text-pri"><span class="mono">৳2,600</span></p><a class="btn btn-pri btn-sm mt-5" href="pages/cart.html">Order now <i class="fa-solid fa-bag-shopping"></i></a></div></article>
+        <article class="promo" data-aos="fade-left"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=75&w=900" alt="" loading="lazy" onerror="this.remove()"><div><span class="tag-pill light">For the table</span><h2 class="text-3xl sm:text-4xl mt-4">Family set for four</h2><p class="mt-3 text-white/85 leading-relaxed">Kacchi biryani, rui kalia, chingri malaikari, beguni, vegetables, rice and pitha.</p><p class="mt-4 font-display text-3xl text-pri"><span class="mono">৳3,200</span></p><a class="btn btn-pri btn-sm mt-5" href="pages/cart.html">Order now <i class="fa-solid fa-bag-shopping"></i></a></div></article>
+      </div>
+    </section>
+
+    <!-- ============ CHEF'S PICKS ============ -->
+    <section class="sec sec-dark">
+      <div class="wrap">
+        <div class="text-center max-w-2xl mx-auto mb-14" data-aos="fade-up"><p class="kicker center">From the kitchen</p><h2 class="text-4xl sm:text-5xl mt-4">Chef&rsquo;s picks</h2></div>
+        <div class="mlist"><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&q=75&w=200" alt="Beguni" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Beguni</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳160</span></span></div><p>Aubergine slices in a spiced gram-flour batter, fried until the edges shatter.</p><a class="mi-add" href="pages/cart.html" aria-label="Add Beguni to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=75&w=200" alt="Kachki bhorta" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Kachki bhorta</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳320</span></span></div><p>Tiny silver fish mashed with raw chilli, red onion and mustard oil.</p><a class="mi-add" href="pages/cart.html" aria-label="Add Kachki bhorta to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=75&w=200" alt="Ilish bhapa" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Ilish bhapa</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳1,380</span></span></div><p>Hilsa steamed with grated coconut, mustard oil and turmeric.</p><a class="mi-add" href="pages/cart.html" aria-label="Add Ilish bhapa to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=75&w=200" alt="Koi bhuna" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Koi bhuna</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳560</span></span></div><p>Climbing perch fried, then cooked dry with onion and garlic.</p><a class="mi-add" href="pages/cart.html" aria-label="Add Koi bhuna to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=75&w=200" alt="Shobji bhaji" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Shobji bhaji</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳240</span></span></div><p>Seasonal vegetables stir-fried with panch phoron.</p><a class="mi-add" href="pages/cart.html" aria-label="Add Shobji bhaji to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&q=75&w=200" alt="Masoor dal" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Masoor dal</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳180</span></span></div><p>Red lentils tempered with garlic and dried chilli.</p><a class="mi-add" href="pages/cart.html" aria-label="Add Masoor dal to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="0"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&q=75&w=200" alt="Rasmalai" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Rasmalai</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳220</span></span></div><p>Soft cheese dumplings in cardamom milk.</p><a class="mi-add" href="pages/cart.html" aria-label="Add Rasmalai to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div><div class="mi" data-aos="fade-up" data-aos-delay="120"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&q=75&w=200" alt="Borhani" loading="lazy" onerror="this.remove()"><div class="grow min-w-0"><div class="mi-head"><h3>Borhani</h3><i class="mi-dots"></i><span class="price"><span class="mono">৳120</span></span></div><p>Salted mint and yoghurt drink. The classic partner to biryani.</p><a class="mi-add" href="pages/cart.html" aria-label="Add Borhani to cart"><i class="fa-solid fa-cart-plus"></i>Add to cart</a></div></div></div>
+        <div class="text-center mt-14" data-aos="fade-up"><a class="btn btn-pri" href="pages/menu.html">View the full menu <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+    <!-- ============ RESERVATION ============ -->
+    <section class="sec sec-dark2 overflow-hidden">
+      <div class="wrap grid lg:grid-cols-2 gap-14 items-center">
+        <div data-aos="fade-right"><p class="kicker">Reservations</p><h2 class="text-4xl sm:text-5xl mt-4 leading-tight">A long table is waiting for you</h2>
+          <p class="lead mt-6">Tell us when you are coming and how many you are. Groups over ten, please call us directly.</p>
+          <ul class="mt-8 space-y-4 list-none p-0">
+            <li class="flex items-center gap-4"><span class="w-12 h-12 rounded-full bg-pri text-white grid place-items-center"><i class="fa-solid fa-phone"></i></span><span class="font-semibold">+880 1700 000000</span></li>
+            <li class="flex items-center gap-4"><span class="w-12 h-12 rounded-full bg-pri text-white grid place-items-center"><i class="fa-regular fa-clock"></i></span><span>Daily from 12:00 pm to 11:00 pm</span></li>
+          </ul></div>
+        <div data-aos="fade-left"><form action="#" method="post" class="bg-white text-ink rounded-3xl p-7 sm:p-10 space-y-5">
+    <h3 class="text-3xl">Reserve your table</h3>
+    <div class="grid sm:grid-cols-2 gap-5"><div class="field"><label for="h-name">Full name</label><input id="h-name" name="name" type="text" placeholder="Your full name" autocomplete="name" required></div><div class="field"><label for="h-phone">Phone number</label><input id="h-phone" name="phone" type="tel" placeholder="01XXXXXXXXX" autocomplete="tel" required></div></div>
+    <div class="field"><label for="h-email">Email address</label><input id="h-email" name="email" type="email" placeholder="you@example.com" autocomplete="email"></div>
+    <div class="grid sm:grid-cols-3 gap-5"><div class="field"><label for="h-date">Date</label><input id="h-date" name="date" type="text" placeholder="Select a date" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'" required></div><div class="field"><label for="h-time">Time</label><select id="h-time" name="time" required><option value="" disabled selected>Select a time</option><option>12:30 pm</option><option>1:30 pm</option><option>2:30 pm</option><option>7:00 pm</option><option>8:00 pm</option><option>9:00 pm</option></select></div><div class="field"><label for="h-guests">Guests</label><select id="h-guests" name="guests" required><option value="" disabled selected>Number of guests</option><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6 guests</option><option>8 guests</option><option>10 guests</option></select></div></div>
+    <div class="field"><label for="h-notes">Allergies or occasion</label><textarea id="h-notes" name="notes" rows="3" placeholder="Tell us about allergies, a birthday or any special request"></textarea></div>
+    <button type="submit" class="btn btn-dark w-full">Request this table <i class="fa-solid fa-arrow-right"></i></button>
+    <p class="text-sm text-mute text-center">We confirm by phone within two hours.</p>
+  </form></div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS (Preline carousel, 3 cards at a time) ============ -->
+    <section class="sec sec-pri overflow-hidden" aria-label="Guest reviews">
+      <div class="wrap">
+        <div class="text-center max-w-2xl mx-auto" data-aos="fade-up"><p class="kicker center">Testimonials</p><h2 class="text-4xl sm:text-5xl mt-4 leading-tight">Kind words from our tables</h2>
+          <div class="rating-strip mt-8"><b>4.9</b><span class="text-left"><span class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span><span class="block text-sm mt-1 text-white/85">from 1,200+ guest reviews</span></span></div></div>
+        <div data-hs-carousel='{"loadingClasses":"opacity-0","isInfiniteLoop":true,"slidesQty":{"xs":1,"md":2,"lg":3}}' class="relative -mx-3 mt-14" data-aos="fade-up">
+          <div class="hs-carousel relative overflow-hidden w-full h-[27rem] sm:h-[24rem]">
+            <div class="hs-carousel-body absolute top-0 bottom-0 start-0 flex flex-nowrap transition-transform duration-700 opacity-0">
+              <div class="hs-carousel-slide"><div class="rv-wrap"><figure class="rv m-0"><div class="rv-top"><span class="qi"><i class="fa-solid fa-quote-left"></i></span><span class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><blockquote>The shorshe ilish tasted like my grandmother&rsquo;s kitchen in Barisal. I booked again before I even left the table.</blockquote><figcaption class="who"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=75&w=200" alt="Nusrat Ahmed" class="av" loading="lazy" onerror="this.remove()"><span><b class="block text-lg leading-tight">Nusrat Ahmed</b><span class="text-mute text-sm">Dhanmondi, Dhaka</span></span></figcaption></figure></div></div><div class="hs-carousel-slide"><div class="rv-wrap"><figure class="rv m-0"><div class="rv-top"><span class="qi"><i class="fa-solid fa-quote-left"></i></span><span class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><blockquote>We came as a table of twelve. The staff paced the dishes perfectly and nobody left hungry. The biryani is the real thing.</blockquote><figcaption class="who"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=75&w=200" alt="Imran Hossain" class="av" loading="lazy" onerror="this.remove()"><span><b class="block text-lg leading-tight">Imran Hossain</b><span class="text-mute text-sm">Gulshan, Dhaka</span></span></figcaption></figure></div></div><div class="hs-carousel-slide"><div class="rv-wrap"><figure class="rv m-0"><div class="rv-top"><span class="qi"><i class="fa-solid fa-quote-left"></i></span><span class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><blockquote>Honest food, fair prices and a mishti doi worth crossing the city for. It is our family&rsquo;s Friday place now.</blockquote><figcaption class="who"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=75&w=200" alt="Farzana Karim" class="av" loading="lazy" onerror="this.remove()"><span><b class="block text-lg leading-tight">Farzana Karim</b><span class="text-mute text-sm">Uttara, Dhaka</span></span></figcaption></figure></div></div><div class="hs-carousel-slide"><div class="rv-wrap"><figure class="rv m-0"><div class="rv-top"><span class="qi"><i class="fa-solid fa-quote-left"></i></span><span class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><blockquote>Spicy means spicy here and I love it. Warm room, quick service and dishes that taste cooked, not assembled.</blockquote><figcaption class="who"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=75&w=200" alt="Tanvir Rahman" class="av" loading="lazy" onerror="this.remove()"><span><b class="block text-lg leading-tight">Tanvir Rahman</b><span class="text-mute text-sm">Mohammadpur, Dhaka</span></span></figcaption></figure></div></div><div class="hs-carousel-slide"><div class="rv-wrap"><figure class="rv m-0"><div class="rv-top"><span class="qi"><i class="fa-solid fa-quote-left"></i></span><span class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><blockquote>My kids ate their vegetables because the bhaji was that good. That is the highest praise I can give a kitchen.</blockquote><figcaption class="who"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=75&w=200" alt="Sadia Islam" class="av" loading="lazy" onerror="this.remove()"><span><b class="block text-lg leading-tight">Sadia Islam</b><span class="text-mute text-sm">Banani, Dhaka</span></span></figcaption></figure></div></div><div class="hs-carousel-slide"><div class="rv-wrap"><figure class="rv m-0"><div class="rv-top"><span class="qi"><i class="fa-solid fa-quote-left"></i></span><span class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><blockquote>Cardamom tea, a quiet corner and a plate of beguni. I come here when I need to think, and I leave happier.</blockquote><figcaption class="who"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=75&w=200" alt="Rashed Karim" class="av" loading="lazy" onerror="this.remove()"><span><b class="block text-lg leading-tight">Rashed Karim</b><span class="text-mute text-sm">Mirpur, Dhaka</span></span></figcaption></figure></div></div>
+            </div>
+          </div>
+          <button type="button" class="hs-carousel-prev car-btn light side-btn side-prev" aria-label="Previous reviews"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="hs-carousel-next car-btn light side-btn side-next" aria-label="Next reviews"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY (instant popup, no page change) ============ -->
+    <section class="sec sec-white" id="gallery">
+      <div class="wrap">
+        <div class="flex flex-wrap items-end justify-between gap-6 mb-12" data-aos="fade-up"><div><p class="kicker">Gallery</p><h2 class="text-4xl sm:text-5xl mt-4">From our kitchen and dining room</h2></div><a class="btn btn-line-dark" href="pages/gallery.html">See all photos <i class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="bento grid grid-cols-2 md:grid-cols-4 auto-rows-[10.5rem] md:auto-rows-[14rem] gap-4">
+          <a href="#hg1" class="col-span-2 row-span-2" data-aos="zoom-in" data-aos-delay="0" aria-label="Enlarge: Plated dish"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=75&w=1000" alt="Plated dish" loading="lazy" onerror="this.remove()"></a>
+          <a href="#hg2" class="" data-aos="zoom-in" data-aos-delay="60" aria-label="Enlarge: The dining room"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=75&w=600" alt="The dining room" loading="lazy" onerror="this.remove()"></a>
+          <a href="#hg3" class="" data-aos="zoom-in" data-aos-delay="120" aria-label="Enlarge: Curries for the table"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&q=75&w=600" alt="Curries for the table" loading="lazy" onerror="this.remove()"></a>
+          <a href="#hg4" class="" data-aos="zoom-in" data-aos-delay="180" aria-label="Enlarge: Mishti doi"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=75&w=600" alt="Mishti doi" loading="lazy" onerror="this.remove()"></a>
+          <a href="#hg5" class="" data-aos="zoom-in" data-aos-delay="240" aria-label="Enlarge: Spices"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=75&w=600" alt="Spices" loading="lazy" onerror="this.remove()"></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="hg1" role="dialog" aria-label="Plated dish">
+      <a class="lb-bg" href="#gallery" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#hg5" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#hg2" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=75&w=1600" alt="Plated dish" loading="lazy" onerror="this.remove()"><figcaption>Plated dish <span class="opacity-60">&middot; 1 of 5</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="hg2" role="dialog" aria-label="The dining room">
+      <a class="lb-bg" href="#gallery" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#hg1" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#hg3" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=75&w=1600" alt="The dining room" loading="lazy" onerror="this.remove()"><figcaption>The dining room <span class="opacity-60">&middot; 2 of 5</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="hg3" role="dialog" aria-label="Curries for the table">
+      <a class="lb-bg" href="#gallery" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#hg2" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#hg4" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&q=75&w=1600" alt="Curries for the table" loading="lazy" onerror="this.remove()"><figcaption>Curries for the table <span class="opacity-60">&middot; 3 of 5</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="hg4" role="dialog" aria-label="Mishti doi">
+      <a class="lb-bg" href="#gallery" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#hg3" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#hg5" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=75&w=1600" alt="Mishti doi" loading="lazy" onerror="this.remove()"><figcaption>Mishti doi <span class="opacity-60">&middot; 4 of 5</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="hg5" role="dialog" aria-label="Spices">
+      <a class="lb-bg" href="#gallery" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#hg4" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#hg1" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=75&w=1600" alt="Spices" loading="lazy" onerror="this.remove()"><figcaption>Spices <span class="opacity-60">&middot; 5 of 5</span></figcaption></figure>
+    </div>
+
+    <!-- ============ BLOG ============ -->
+    <section class="sec sec-soft">
+      <div class="wrap">
+        <div class="flex flex-wrap items-end justify-between gap-6 mb-12" data-aos="fade-up"><div><p class="kicker">From the blog</p><h2 class="text-4xl sm:text-5xl mt-4">Notes from our kitchen</h2></div><a class="btn btn-line-dark" href="pages/blog.html">All articles</a></div>
+        <div class="grid gap-7 md:grid-cols-3"><article class="bc" data-aos="fade-up" data-aos-delay="0"><a href="pages/blog-details.html" class="ph zoom block" aria-label="How we choose hilsa at the morning landing"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=75&w=700" alt="How we choose hilsa at the morning landing" loading="lazy" onerror="this.remove()"></a>
+  <div class="body"><div class="meta"><span><i class="fa-regular fa-calendar"></i>18 Nov 2026</span><span><i class="fa-regular fa-folder"></i>Kitchen notes</span></div>
+  <h3 class="text-2xl mt-3 leading-snug"><a href="pages/blog-details.html">How we choose hilsa at the morning landing</a></h3>
+  <p class="mt-3 text-mute leading-relaxed">Eyes, gills, firmness and smell. What our buyer checks before a single fish comes to the kitchen.</p>
+  <a class="more" href="pages/blog-details.html">Read more <i class="fa-solid fa-arrow-right"></i></a></div></article><article class="bc" data-aos="fade-up" data-aos-delay="100"><a href="pages/blog-details.html" class="ph zoom block" aria-label="Mustard oil: why we press it ourselves"><img src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&q=75&w=700" alt="Mustard oil: why we press it ourselves" loading="lazy" onerror="this.remove()"></a>
+  <div class="body"><div class="meta"><span><i class="fa-regular fa-calendar"></i>09 Nov 2026</span><span><i class="fa-regular fa-folder"></i>Ingredients</span></div>
+  <h3 class="text-2xl mt-3 leading-snug"><a href="pages/blog-details.html">Mustard oil: why we press it ourselves</a></h3>
+  <p class="mt-3 text-mute leading-relaxed">A small press, a short supply chain and a sharper, cleaner heat in every steamed dish.</p>
+  <a class="more" href="pages/blog-details.html">Read more <i class="fa-solid fa-arrow-right"></i></a></div></article><article class="bc" data-aos="fade-up" data-aos-delay="200"><a href="pages/blog-details.html" class="ph zoom block" aria-label="A short guide to ordering for a table of six"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=75&w=700" alt="A short guide to ordering for a table of six" loading="lazy" onerror="this.remove()"></a>
+  <div class="body"><div class="meta"><span><i class="fa-regular fa-calendar"></i>29 Oct 2026</span><span><i class="fa-regular fa-folder"></i>Guides</span></div>
+  <h3 class="text-2xl mt-3 leading-snug"><a href="pages/blog-details.html">A short guide to ordering for a table of six</a></h3>
+  <p class="mt-3 text-mute leading-relaxed">How many plates, how much rice, and the one thing people always forget to add.</p>
+  <a class="more" href="pages/blog-details.html">Read more <i class="fa-solid fa-arrow-right"></i></a></div></article></div>
+      </div>
+    </section>
+
+    <!-- ============ COMMON CTA ============ -->
+    <section class="cta">
+      <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&q=75&w=1800" alt="" loading="lazy" onerror="this.remove()">
+      <div class="wrap" data-aos="fade-up">
+        <p class="kicker center on-dark">Reservations and enquiries</p>
+        <h2 class="text-4xl sm:text-6xl max-w-3xl mx-auto mt-5 leading-tight">Hungry? There is always a seat at our table</h2>
+        <p class="lead mt-6 max-w-xl mx-auto text-white">Book ahead for Friday dinner, or call us and we will find you a spot.</p>
+        <div class="mt-10 flex flex-wrap gap-4 justify-center">
+          <a class="btn btn-pri" href="pages/reservations.html">Book a table <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="btn btn-line" href="pages/contact.html">Contact us</a>
+        </div>
+        <p class="mt-8 font-display text-2xl text-pri"><i class="fa-solid fa-phone mr-3 text-xl"></i>+880 1700 000000</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+        <p class="mt-5 text-white/70 leading-relaxed max-w-xs">Slow curries, river fish and rice by the pot. Bengali home cooking in the heart of Dhanmondi since 2017.</p>
+        <div class="soc mt-6"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></div>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul class="space-y-3 list-none p-0 m-0">
+          <li><a class="fl" href="index.html">Home</a></li><li><a class="fl" href="pages/menu.html">Menu</a></li><li><a class="fl" href="pages/about.html">About us</a></li>
+          <li><a class="fl" href="pages/gallery.html">Gallery</a></li><li><a class="fl" href="pages/blog.html">Blog</a></li><li><a class="fl" href="pages/reservations.html">Reservations</a></li><li><a class="fl" href="pages/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <ul class="space-y-3 list-none p-0 m-0 text-white/75">
+          <li class="flex justify-between gap-4"><span>Saturday to Thursday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 to 3:30 pm<br>7:00 to 11:00 pm</li>
+          <li class="flex justify-between gap-4 pt-1"><span>Friday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 pm to 11:00 pm</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="space-y-4 list-none p-0 m-0 text-white/75">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-pri mt-1.5"></i><span>House 12, Road 4<br>Dhanmondi, Dhaka 1205</span></li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-pri mt-1.5"></i><a class="fl" href="tel:+8801700000000">+880 1700 000000</a></li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-pri mt-1.5"></i><a class="fl" href="mailto:hello@saffrontable.example">hello@saffrontable.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="wrap py-6 flex flex-col sm:flex-row gap-3 justify-between items-center text-sm text-white/60">
+        <p>&copy; 2026 Saffron Table. All rights reserved.</p>
+        <p class="credit">Design and developed by <a href="#">WT Genious</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Preline JS (sliders, accordion, mobile menu). After npm install you can use ../node_modules/preline/dist/preline.js instead. -->
+  <script src="https://cdn.jsdelivr.net/npm/preline@2.5.1/dist/preline.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

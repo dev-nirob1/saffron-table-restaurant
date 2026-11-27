@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | Saffron Table</title>
+  <meta name="description" content="Kitchen notes, ingredient stories and recipes from Saffron Table.">
+  <meta name="theme-color" content="#2B1F18">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Fraunces (headings), Hanken Grotesk (text), Noto Sans Bengali (Bengali dish names), JetBrains Mono (prices) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons (Font Awesome) and scroll animations (AOS) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <!-- Tailwind. PREVIEW MODE uses the Play CDN (the next two lines).
+       When you switch to the Tailwind CLI (see README.md): delete those two lines and un-comment the compiled stylesheet below. -->
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+  <!-- <link rel="stylesheet" href="../assets/css/tailwind.css"> -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar">
+    <div class="wrap flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-2.5">
+      <p class="flex flex-wrap items-center gap-x-6 gap-y-1">
+        <a href="tel:+8801700000000"><i class="fa-solid fa-phone mr-2 text-pri"></i>+880 1700 000000</a>
+        <span class="hidden sm:inline"><i class="fa-regular fa-clock mr-2 text-pri"></i>Open daily from 12:00 pm to 11:00 pm</span>
+      </p>
+      <div class="soc"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <nav class="wrap flex flex-wrap items-center justify-between py-3.5" aria-label="Main">
+      <a href="../index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+
+      <div class="flex items-center gap-3 lg:hidden">
+        <a href="cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a>
+        <button type="button" class="hs-collapse-toggle icon-btn" id="nav-toggle" data-hs-collapse="#nav-menu" aria-controls="nav-menu" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+      </div>
+
+      <div id="nav-menu" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow lg:block lg:basis-auto lg:grow-0">
+        <ul class="flex flex-col py-4 lg:flex-row lg:items-center lg:py-0 list-none m-0 p-0">
+          <li><a class="nav-a" href="../index.html">Home</a></li>
+          <li><a class="nav-a" href="menu.html">Menu</a></li>
+          <li><a class="nav-a" href="about.html">About</a></li>
+          <li><a class="nav-a" href="gallery.html">Gallery</a></li>
+          <li><a class="nav-a is-active" href="blog.html">Blog</a></li>
+          <li><a class="nav-a" href="reservations.html">Reservations</a></li>
+          <li class="hidden lg:block ml-3"><a href="cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a></li>
+          <li class="mt-4 lg:mt-0 lg:ml-4"><a class="btn btn-pri btn-sm w-full lg:w-auto" href="contact.html">Contact us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ PAGE BANNER ============ -->
+    <section class="banner">
+      <img src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&q=75&w=1800" alt="" onerror="this.remove()">
+      <div class="wrap">
+        <h1 class="text-5xl sm:text-6xl" data-aos="fade-up">Our blog</h1>
+        <p class="lead mt-5 max-w-xl mx-auto text-white" data-aos="fade-up" data-aos-delay="100">Kitchen notes, ingredient stories and recipes.</p>
+        <ol class="crumbs" data-aos="fade-up" data-aos-delay="200"><li><a href="../index.html">Home</a></li><li aria-current="page">Blog</li></ol>
+      </div>
+    </section>
+
+    <section class="sec sec-white">
+      <div class="wrap">
+        <div class="grid gap-7 md:grid-cols-2 lg:grid-cols-3"><article class="bc" data-aos="fade-up" data-aos-delay="0"><a href="blog-details.html" class="ph zoom block" aria-label="How we choose hilsa at the morning landing"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=75&w=700" alt="How we choose hilsa at the morning landing" loading="lazy" onerror="this.remove()"></a>
+  <div class="body"><div class="meta"><span><i class="fa-regular fa-calendar"></i>18 Nov 2026</span><span><i class="fa-regular fa-folder"></i>Kitchen notes</span></div>
+  <h3 class="text-2xl mt-3 leading-snug"><a href="blog-details.html">How we choose hilsa at the morning landing</a></h3>
+  <p class="mt-3 text-mute leading-relaxed">Eyes, gills, firmness and smell. What our buyer checks before a single fish comes to the kitchen.</p>
+  <a class="more" href="blog-details.html">Read more <i class="fa-solid fa-arrow-right"></i></a></div></article><article class="bc" data-aos="fade-up" data-aos-delay="100"><a href="blog-details.html" class="ph zoom block" aria-label="Mustard oil: why we press it ourselves"><img src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&q=75&w=700" alt="Mustard oil: why we press it ourselves" loading="lazy" onerror="this.remove()"></a>
+  <div class="body"><div class="meta"><span><i class="fa-regular fa-calendar"></i>09 Nov 2026</span><span><i class="fa-regular fa-folder"></i>Ingredients</span></div>
+  <h3 class="text-2xl mt-3 leading-snug"><a href="blog-details.html">Mustard oil: why we press it ourselves</a></h3>
+  <p class="mt-3 text-mute leading-relaxed">A small press, a short supply chain and a sharper, cleaner heat in every steamed dish.</p>
+  <a class="more" href="blog-details.html">Read more <i class="fa-solid fa-arrow-right"></i></a></div></article><article class="bc" data-aos="fade-up" data-aos-delay="200"><a href="blog-details.html" class="ph zoom block" aria-label="A short guide to ordering for a table of six"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=75&w=700" alt="A short guide to ordering for a table of six" loading="lazy" onerror="this.remove()"></a>
+  <div class="body"><div class="meta"><span><i class="fa-regular fa-calendar"></i>29 Oct 2026</span><span><i class="fa-regular fa-folder"></i>Guides</span></div>
+  <h3 class="text-2xl mt-3 leading-snug"><a href="blog-details.html">A short guide to ordering for a table of six</a></h3>
+  <p class="mt-3 text-mute leading-relaxed">How many plates, how much rice, and the one thing people always forget to add.</p>
+  <a class="more" href="blog-details.html">Read more <i class="fa-solid fa-arrow-right"></i></a></div></article><article class="bc" data-aos="fade-up" data-aos-delay="0"><a href="blog-details.html" class="ph zoom block" aria-label="The case for a very simple dal"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&q=75&w=700" alt="The case for a very simple dal" loading="lazy" onerror="this.remove()"></a>
+  <div class="body"><div class="meta"><span><i class="fa-regular fa-calendar"></i>14 Oct 2026</span><span><i class="fa-regular fa-folder"></i>Recipes</span></div>
+  <h3 class="text-2xl mt-3 leading-snug"><a href="blog-details.html">The case for a very simple dal</a></h3>
+  <p class="mt-3 text-mute leading-relaxed">Red lentils, garlic, dried chilli and patience. Why we never add anything else.</p>
+  <a class="more" href="blog-details.html">Read more <i class="fa-solid fa-arrow-right"></i></a></div></article><article class="bc" data-aos="fade-up" data-aos-delay="100"><a href="blog-details.html" class="ph zoom block" aria-label="Winter pitha, step by step"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&q=75&w=700" alt="Winter pitha, step by step" loading="lazy" onerror="this.remove()"></a>
+  <div class="body"><div class="meta"><span><i class="fa-regular fa-calendar"></i>02 Oct 2026</span><span><i class="fa-regular fa-folder"></i>Recipes</span></div>
+  <h3 class="text-2xl mt-3 leading-snug"><a href="blog-details.html">Winter pitha, step by step</a></h3>
+  <p class="mt-3 text-mute leading-relaxed">Rice flour, date molasses and a very early start. Shirin walks through the dough.</p>
+  <a class="more" href="blog-details.html">Read more <i class="fa-solid fa-arrow-right"></i></a></div></article><article class="bc" data-aos="fade-up" data-aos-delay="200"><a href="blog-details.html" class="ph zoom block" aria-label="What a sealed-pot biryani really means"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=75&w=700" alt="What a sealed-pot biryani really means" loading="lazy" onerror="this.remove()"></a>
+  <div class="body"><div class="meta"><span><i class="fa-regular fa-calendar"></i>21 Sep 2026</span><span><i class="fa-regular fa-folder"></i>Kitchen notes</span></div>
+  <h3 class="text-2xl mt-3 leading-snug"><a href="blog-details.html">What a sealed-pot biryani really means</a></h3>
+  <p class="mt-3 text-mute leading-relaxed">Why we cook mutton and rice together, and why the seal is broken at your table.</p>
+  <a class="more" href="blog-details.html">Read more <i class="fa-solid fa-arrow-right"></i></a></div></article></div>
+        <nav class="flex justify-center gap-3 mt-16" aria-label="Pagination"><span class="btn btn-pri btn-sm" aria-current="page">1</span><a class="btn btn-line-dark btn-sm" href="#">2</a><a class="btn btn-line-dark btn-sm" href="#">Next <i class="fa-solid fa-arrow-right"></i></a></nav>
+      </div>
+    </section>
+
+    <!-- ============ COMMON CTA ============ -->
+    <section class="cta">
+      <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&q=75&w=1800" alt="" loading="lazy" onerror="this.remove()">
+      <div class="wrap" data-aos="fade-up">
+        <p class="kicker center on-dark">Reservations and enquiries</p>
+        <h2 class="text-4xl sm:text-6xl max-w-3xl mx-auto mt-5 leading-tight">Hungry? There is always a seat at our table</h2>
+        <p class="lead mt-6 max-w-xl mx-auto text-white">Book ahead for Friday dinner, or call us and we will find you a spot.</p>
+        <div class="mt-10 flex flex-wrap gap-4 justify-center">
+          <a class="btn btn-pri" href="reservations.html">Book a table <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="btn btn-line" href="contact.html">Contact us</a>
+        </div>
+        <p class="mt-8 font-display text-2xl text-pri"><i class="fa-solid fa-phone mr-3 text-xl"></i>+880 1700 000000</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <a href="../index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+        <p class="mt-5 text-white/70 leading-relaxed max-w-xs">Slow curries, river fish and rice by the pot. Bengali home cooking in the heart of Dhanmondi since 2017.</p>
+        <div class="soc mt-6"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></div>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul class="space-y-3 list-none p-0 m-0">
+          <li><a class="fl" href="../index.html">Home</a></li><li><a class="fl" href="menu.html">Menu</a></li><li><a class="fl" href="about.html">About us</a></li>
+          <li><a class="fl" href="gallery.html">Gallery</a></li><li><a class="fl" href="blog.html">Blog</a></li><li><a class="fl" href="reservations.html">Reservations</a></li><li><a class="fl" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <ul class="space-y-3 list-none p-0 m-0 text-white/75">
+          <li class="flex justify-between gap-4"><span>Saturday to Thursday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 to 3:30 pm<br>7:00 to 11:00 pm</li>
+          <li class="flex justify-between gap-4 pt-1"><span>Friday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 pm to 11:00 pm</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="space-y-4 list-none p-0 m-0 text-white/75">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-pri mt-1.5"></i><span>House 12, Road 4<br>Dhanmondi, Dhaka 1205</span></li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-pri mt-1.5"></i><a class="fl" href="tel:+8801700000000">+880 1700 000000</a></li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-pri mt-1.5"></i><a class="fl" href="mailto:hello@saffrontable.example">hello@saffrontable.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="wrap py-6 flex flex-col sm:flex-row gap-3 justify-between items-center text-sm text-white/60">
+        <p>&copy; 2026 Saffron Table. All rights reserved.</p>
+        <p class="credit">Design and developed by <a href="#">WT Genious</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Preline JS (sliders, accordion, mobile menu). After npm install you can use ../node_modules/preline/dist/preline.js instead. -->
+  <script src="https://cdn.jsdelivr.net/npm/preline@2.5.1/dist/preline.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Saffron Table</title>
+  <meta name="description" content="Photos from the Saffron Table kitchen and dining room.">
+  <meta name="theme-color" content="#2B1F18">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Fraunces (headings), Hanken Grotesk (text), Noto Sans Bengali (Bengali dish names), JetBrains Mono (prices) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons (Font Awesome) and scroll animations (AOS) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <!-- Tailwind. PREVIEW MODE uses the Play CDN (the next two lines).
+       When you switch to the Tailwind CLI (see README.md): delete those two lines and un-comment the compiled stylesheet below. -->
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+  <!-- <link rel="stylesheet" href="../assets/css/tailwind.css"> -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar">
+    <div class="wrap flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-2.5">
+      <p class="flex flex-wrap items-center gap-x-6 gap-y-1">
+        <a href="tel:+8801700000000"><i class="fa-solid fa-phone mr-2 text-pri"></i>+880 1700 000000</a>
+        <span class="hidden sm:inline"><i class="fa-regular fa-clock mr-2 text-pri"></i>Open daily from 12:00 pm to 11:00 pm</span>
+      </p>
+      <div class="soc"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <nav class="wrap flex flex-wrap items-center justify-between py-3.5" aria-label="Main">
+      <a href="../index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+
+      <div class="flex items-center gap-3 lg:hidden">
+        <a href="cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a>
+        <button type="button" class="hs-collapse-toggle icon-btn" id="nav-toggle" data-hs-collapse="#nav-menu" aria-controls="nav-menu" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+      </div>
+
+      <div id="nav-menu" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow lg:block lg:basis-auto lg:grow-0">
+        <ul class="flex flex-col py-4 lg:flex-row lg:items-center lg:py-0 list-none m-0 p-0">
+          <li><a class="nav-a" href="../index.html">Home</a></li>
+          <li><a class="nav-a" href="menu.html">Menu</a></li>
+          <li><a class="nav-a" href="about.html">About</a></li>
+          <li><a class="nav-a is-active" href="gallery.html">Gallery</a></li>
+          <li><a class="nav-a" href="blog.html">Blog</a></li>
+          <li><a class="nav-a" href="reservations.html">Reservations</a></li>
+          <li class="hidden lg:block ml-3"><a href="cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a></li>
+          <li class="mt-4 lg:mt-0 lg:ml-4"><a class="btn btn-pri btn-sm w-full lg:w-auto" href="contact.html">Contact us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ PAGE BANNER ============ -->
+    <section class="banner">
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=75&w=1800" alt="" onerror="this.remove()">
+      <div class="wrap">
+        <h1 class="text-5xl sm:text-6xl" data-aos="fade-up">Gallery</h1>
+        <p class="lead mt-5 max-w-xl mx-auto text-white" data-aos="fade-up" data-aos-delay="100">Banana leaves, mustard oil, steam and a lot of rice. Click any photo to enlarge it.</p>
+        <ol class="crumbs" data-aos="fade-up" data-aos-delay="200"><li><a href="../index.html">Home</a></li><li aria-current="page">Gallery</li></ol>
+      </div>
+    </section>
+
+    <section class="sec sec-white" id="gallery-grid">
+      <div class="wrap">
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+          <a class="g-tile" href="#g1" data-aos="zoom-in" data-aos-delay="0" aria-label="Enlarge: Plated dish"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=75&w=800" alt="Plated dish" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g2" data-aos="zoom-in" data-aos-delay="100" aria-label="Enlarge: The dining room"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=75&w=800" alt="The dining room" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g3" data-aos="zoom-in" data-aos-delay="200" aria-label="Enlarge: Curries for the table"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&q=75&w=800" alt="Curries for the table" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g4" data-aos="zoom-in" data-aos-delay="0" aria-label="Enlarge: Mishti doi"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=75&w=800" alt="Mishti doi" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g5" data-aos="zoom-in" data-aos-delay="100" aria-label="Enlarge: Spices"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=75&w=800" alt="Spices" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g6" data-aos="zoom-in" data-aos-delay="200" aria-label="Enlarge: Kacchi biryani"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&q=75&w=800" alt="Kacchi biryani" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g7" data-aos="zoom-in" data-aos-delay="0" aria-label="Enlarge: Shorshe ilish"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=75&w=800" alt="Shorshe ilish" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g8" data-aos="zoom-in" data-aos-delay="100" aria-label="Enlarge: Candle-lit tables"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=75&w=800" alt="Candle-lit tables" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g9" data-aos="zoom-in" data-aos-delay="200" aria-label="Enlarge: On the line"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=75&w=800" alt="On the line" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g10" data-aos="zoom-in" data-aos-delay="0" aria-label="Enlarge: Gondhoraj lemonade"><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=75&w=800" alt="Gondhoraj lemonade" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g11" data-aos="zoom-in" data-aos-delay="100" aria-label="Enlarge: A sharing platter"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=75&w=800" alt="A sharing platter" loading="lazy" onerror="this.remove()"></a><a class="g-tile" href="#g12" data-aos="zoom-in" data-aos-delay="200" aria-label="Enlarge: Vegetable bhaji"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=75&w=800" alt="Vegetable bhaji" loading="lazy" onerror="this.remove()"></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="g1" role="dialog" aria-label="Plated dish">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g12" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g2" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=75&w=1600" alt="Plated dish" loading="lazy" onerror="this.remove()"><figcaption>Plated dish <span class="opacity-60">&middot; 1 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g2" role="dialog" aria-label="The dining room">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g1" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g3" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=75&w=1600" alt="The dining room" loading="lazy" onerror="this.remove()"><figcaption>The dining room <span class="opacity-60">&middot; 2 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g3" role="dialog" aria-label="Curries for the table">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g2" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g4" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&q=75&w=1600" alt="Curries for the table" loading="lazy" onerror="this.remove()"><figcaption>Curries for the table <span class="opacity-60">&middot; 3 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g4" role="dialog" aria-label="Mishti doi">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g3" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g5" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=75&w=1600" alt="Mishti doi" loading="lazy" onerror="this.remove()"><figcaption>Mishti doi <span class="opacity-60">&middot; 4 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g5" role="dialog" aria-label="Spices">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g4" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g6" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=75&w=1600" alt="Spices" loading="lazy" onerror="this.remove()"><figcaption>Spices <span class="opacity-60">&middot; 5 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g6" role="dialog" aria-label="Kacchi biryani">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g5" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g7" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&q=75&w=1600" alt="Kacchi biryani" loading="lazy" onerror="this.remove()"><figcaption>Kacchi biryani <span class="opacity-60">&middot; 6 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g7" role="dialog" aria-label="Shorshe ilish">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g6" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g8" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=75&w=1600" alt="Shorshe ilish" loading="lazy" onerror="this.remove()"><figcaption>Shorshe ilish <span class="opacity-60">&middot; 7 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g8" role="dialog" aria-label="Candle-lit tables">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g7" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g9" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=75&w=1600" alt="Candle-lit tables" loading="lazy" onerror="this.remove()"><figcaption>Candle-lit tables <span class="opacity-60">&middot; 8 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g9" role="dialog" aria-label="On the line">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g8" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g10" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=75&w=1600" alt="On the line" loading="lazy" onerror="this.remove()"><figcaption>On the line <span class="opacity-60">&middot; 9 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g10" role="dialog" aria-label="Gondhoraj lemonade">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g9" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g11" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=75&w=1600" alt="Gondhoraj lemonade" loading="lazy" onerror="this.remove()"><figcaption>Gondhoraj lemonade <span class="opacity-60">&middot; 10 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g11" role="dialog" aria-label="A sharing platter">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g10" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g12" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=75&w=1600" alt="A sharing platter" loading="lazy" onerror="this.remove()"><figcaption>A sharing platter <span class="opacity-60">&middot; 11 of 12</span></figcaption></figure>
+    </div>
+    <div class="lightbox" id="g12" role="dialog" aria-label="Vegetable bhaji">
+      <a class="lb-bg" href="#gallery-grid" aria-label="Close"></a>
+      <a class="lb-btn lb-close" href="#gallery-grid" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+      <a class="lb-btn lb-prev" href="#g11" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></a>
+      <a class="lb-btn lb-next" href="#g1" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></a>
+      <figure><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=75&w=1600" alt="Vegetable bhaji" loading="lazy" onerror="this.remove()"><figcaption>Vegetable bhaji <span class="opacity-60">&middot; 12 of 12</span></figcaption></figure>
+    </div>
+
+    <!-- ============ COMMON CTA ============ -->
+    <section class="cta">
+      <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&q=75&w=1800" alt="" loading="lazy" onerror="this.remove()">
+      <div class="wrap" data-aos="fade-up">
+        <p class="kicker center on-dark">Reservations and enquiries</p>
+        <h2 class="text-4xl sm:text-6xl max-w-3xl mx-auto mt-5 leading-tight">Hungry? There is always a seat at our table</h2>
+        <p class="lead mt-6 max-w-xl mx-auto text-white">Book ahead for Friday dinner, or call us and we will find you a spot.</p>
+        <div class="mt-10 flex flex-wrap gap-4 justify-center">
+          <a class="btn btn-pri" href="reservations.html">Book a table <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="btn btn-line" href="contact.html">Contact us</a>
+        </div>
+        <p class="mt-8 font-display text-2xl text-pri"><i class="fa-solid fa-phone mr-3 text-xl"></i>+880 1700 000000</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <a href="../index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+        <p class="mt-5 text-white/70 leading-relaxed max-w-xs">Slow curries, river fish and rice by the pot. Bengali home cooking in the heart of Dhanmondi since 2017.</p>
+        <div class="soc mt-6"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></div>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul class="space-y-3 list-none p-0 m-0">
+          <li><a class="fl" href="../index.html">Home</a></li><li><a class="fl" href="menu.html">Menu</a></li><li><a class="fl" href="about.html">About us</a></li>
+          <li><a class="fl" href="gallery.html">Gallery</a></li><li><a class="fl" href="blog.html">Blog</a></li><li><a class="fl" href="reservations.html">Reservations</a></li><li><a class="fl" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <ul class="space-y-3 list-none p-0 m-0 text-white/75">
+          <li class="flex justify-between gap-4"><span>Saturday to Thursday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 to 3:30 pm<br>7:00 to 11:00 pm</li>
+          <li class="flex justify-between gap-4 pt-1"><span>Friday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 pm to 11:00 pm</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="space-y-4 list-none p-0 m-0 text-white/75">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-pri mt-1.5"></i><span>House 12, Road 4<br>Dhanmondi, Dhaka 1205</span></li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-pri mt-1.5"></i><a class="fl" href="tel:+8801700000000">+880 1700 000000</a></li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-pri mt-1.5"></i><a class="fl" href="mailto:hello@saffrontable.example">hello@saffrontable.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="wrap py-6 flex flex-col sm:flex-row gap-3 justify-between items-center text-sm text-white/60">
+        <p>&copy; 2026 Saffron Table. All rights reserved.</p>
+        <p class="credit">Design and developed by <a href="#">WT Genious</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Preline JS (sliders, accordion, mobile menu). After npm install you can use ../node_modules/preline/dist/preline.js instead. -->
+  <script src="https://cdn.jsdelivr.net/npm/preline@2.5.1/dist/preline.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

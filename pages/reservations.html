@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservations | Saffron Table</title>
+  <meta name="description" content="Book a table at Saffron Table in Dhanmondi, Dhaka.">
+  <meta name="theme-color" content="#2B1F18">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Fraunces (headings), Hanken Grotesk (text), Noto Sans Bengali (Bengali dish names), JetBrains Mono (prices) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons (Font Awesome) and scroll animations (AOS) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <!-- Tailwind. PREVIEW MODE uses the Play CDN (the next two lines).
+       When you switch to the Tailwind CLI (see README.md): delete those two lines and un-comment the compiled stylesheet below. -->
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+  <!-- <link rel="stylesheet" href="../assets/css/tailwind.css"> -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar">
+    <div class="wrap flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-2.5">
+      <p class="flex flex-wrap items-center gap-x-6 gap-y-1">
+        <a href="tel:+8801700000000"><i class="fa-solid fa-phone mr-2 text-pri"></i>+880 1700 000000</a>
+        <span class="hidden sm:inline"><i class="fa-regular fa-clock mr-2 text-pri"></i>Open daily from 12:00 pm to 11:00 pm</span>
+      </p>
+      <div class="soc"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <nav class="wrap flex flex-wrap items-center justify-between py-3.5" aria-label="Main">
+      <a href="../index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+
+      <div class="flex items-center gap-3 lg:hidden">
+        <a href="cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a>
+        <button type="button" class="hs-collapse-toggle icon-btn" id="nav-toggle" data-hs-collapse="#nav-menu" aria-controls="nav-menu" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+      </div>
+
+      <div id="nav-menu" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow lg:block lg:basis-auto lg:grow-0">
+        <ul class="flex flex-col py-4 lg:flex-row lg:items-center lg:py-0 list-none m-0 p-0">
+          <li><a class="nav-a" href="../index.html">Home</a></li>
+          <li><a class="nav-a" href="menu.html">Menu</a></li>
+          <li><a class="nav-a" href="about.html">About</a></li>
+          <li><a class="nav-a" href="gallery.html">Gallery</a></li>
+          <li><a class="nav-a" href="blog.html">Blog</a></li>
+          <li><a class="nav-a is-active" href="reservations.html">Reservations</a></li>
+          <li class="hidden lg:block ml-3"><a href="cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a></li>
+          <li class="mt-4 lg:mt-0 lg:ml-4"><a class="btn btn-pri btn-sm w-full lg:w-auto" href="contact.html">Contact us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ PAGE BANNER ============ -->
+    <section class="banner">
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=75&w=1800" alt="" onerror="this.remove()">
+      <div class="wrap">
+        <h1 class="text-5xl sm:text-6xl" data-aos="fade-up">Book a table</h1>
+        <p class="lead mt-5 max-w-xl mx-auto text-white" data-aos="fade-up" data-aos-delay="100">Tell us when you are coming and how many you are.</p>
+        <ol class="crumbs" data-aos="fade-up" data-aos-delay="200"><li><a href="../index.html">Home</a></li><li aria-current="page">Reservations</li></ol>
+      </div>
+    </section>
+
+    <section class="sec sec-soft">
+      <div class="wrap grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7" data-aos="fade-right"><form action="#" method="post" class="bg-white text-ink rounded-3xl p-7 sm:p-10 space-y-5">
+    <h3 class="text-3xl">Reserve your table</h3>
+    <div class="grid sm:grid-cols-2 gap-5"><div class="field"><label for="r-name">Full name</label><input id="r-name" name="name" type="text" placeholder="Your full name" autocomplete="name" required></div><div class="field"><label for="r-phone">Phone number</label><input id="r-phone" name="phone" type="tel" placeholder="01XXXXXXXXX" autocomplete="tel" required></div></div>
+    <div class="field"><label for="r-email">Email address</label><input id="r-email" name="email" type="email" placeholder="you@example.com" autocomplete="email"></div>
+    <div class="grid sm:grid-cols-3 gap-5"><div class="field"><label for="r-date">Date</label><input id="r-date" name="date" type="text" placeholder="Select a date" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'" required></div><div class="field"><label for="r-time">Time</label><select id="r-time" name="time" required><option value="" disabled selected>Select a time</option><option>12:30 pm</option><option>1:30 pm</option><option>2:30 pm</option><option>7:00 pm</option><option>8:00 pm</option><option>9:00 pm</option></select></div><div class="field"><label for="r-guests">Guests</label><select id="r-guests" name="guests" required><option value="" disabled selected>Number of guests</option><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6 guests</option><option>8 guests</option><option>10 guests</option></select></div></div>
+    <div class="field"><label for="r-notes">Allergies or occasion</label><textarea id="r-notes" name="notes" rows="3" placeholder="Tell us about allergies, a birthday or any special request"></textarea></div>
+    <button type="submit" class="btn btn-dark w-full">Request this table <i class="fa-solid fa-arrow-right"></i></button>
+    <p class="text-sm text-mute text-center">We confirm by phone within two hours.</p>
+  </form></div>
+        <aside class="lg:col-span-5 space-y-6" data-aos="fade-left">
+          <div class="rounded-3xl bg-ink text-white p-8"><h2 class="text-2xl">Opening hours</h2><ul class="mt-5 list-none p-0 space-y-3 text-white/80"><li class="flex justify-between gap-4"><span>Saturday to Thursday</span><span class="text-pri font-semibold text-right">12 to 3:30 pm<br>7 to 11 pm</span></li><li class="flex justify-between gap-4 border-t border-white/10 pt-3"><span>Friday</span><span class="text-pri font-semibold">12 pm to 11 pm</span></li></ul></div>
+          <div class="rounded-3xl bg-white p-8 border border-[rgba(43,31,24,.1)]"><h2 class="text-2xl">Good to know</h2><ul class="mt-5 list-none p-0 space-y-4"><li class="flex gap-4"><i class="fa-solid fa-phone-volume text-pri mt-1"></i><span>We confirm by phone within two hours.</span></li><li class="flex gap-4"><i class="fa-solid fa-calendar-check text-pri mt-1"></i><span>Friday dinner books out about a week ahead.</span></li><li class="flex gap-4"><i class="fa-solid fa-users text-pri mt-1"></i><span>Groups over ten: call <a class="font-bold" href="tel:+8801700000000">+880 1700 000000</a>.</span></li></ul></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ FAQ (Preline accordion) ============ -->
+    <section class="sec sec-white">
+      <noscript><style>.faq .hs-accordion-content.hidden { display: block; }</style></noscript>
+      <div class="wrap grid lg:grid-cols-12 gap-14">
+        <div class="lg:col-span-4" data-aos="fade-right">
+          <p class="kicker">Before you book</p>
+          <h2 class="text-4xl sm:text-5xl mt-4 leading-tight">Frequently asked questions</h2>
+          <p class="lead mt-5">Quick answers about bookings, groups, parking and allergies. Tap a question to see the answer.</p>
+          <a class="btn btn-dark mt-8" href="contact.html">Ask us something else <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="lg:col-span-8 faq hs-accordion-group" data-aos="fade-left">
+          <div class="hs-accordion active" id="faq-1">
+            <button type="button" class="hs-accordion-toggle" id="faq-b1" aria-expanded="true" aria-controls="faq-c1"><span class="n">01</span><span class="q">Can I cancel or change my booking?</span><span class="pm"><i class="fa-solid fa-plus"></i></span></button>
+            <div id="faq-c1" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300" role="region" aria-labelledby="faq-b1"><p>Yes. Call us at least three hours before your booking and we will move or cancel it at no charge.</p></div>
+          </div>
+          <div class="hs-accordion" id="faq-2">
+            <button type="button" class="hs-accordion-toggle" id="faq-b2" aria-expanded="false" aria-controls="faq-c2"><span class="n">02</span><span class="q">How long do you hold my table?</span><span class="pm"><i class="fa-solid fa-plus"></i></span></button>
+            <div id="faq-c2" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300 hidden" role="region" aria-labelledby="faq-b2"><p>We hold your table for 15 minutes after your booking time. If you are running late, give us a call.</p></div>
+          </div>
+          <div class="hs-accordion" id="faq-3">
+            <button type="button" class="hs-accordion-toggle" id="faq-b3" aria-expanded="false" aria-controls="faq-c3"><span class="n">03</span><span class="q">Do you have vegetarian dishes?</span><span class="pm"><i class="fa-solid fa-plus"></i></span></button>
+            <div id="faq-c3" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300 hidden" role="region" aria-labelledby="faq-b3"><p>Every course on the menu has vegetarian dishes. Mention allergies in the notes and the kitchen will plan around them.</p></div>
+          </div>
+          <div class="hs-accordion" id="faq-4">
+            <button type="button" class="hs-accordion-toggle" id="faq-b4" aria-expanded="false" aria-controls="faq-c4"><span class="n">04</span><span class="q">Is there parking?</span><span class="pm"><i class="fa-solid fa-plus"></i></span></button>
+            <div id="faq-c4" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300 hidden" role="region" aria-labelledby="faq-b4"><p>There is space for six cars at the front, plus a valet on Friday and Saturday evenings.</p></div>
+          </div>
+          <div class="hs-accordion" id="faq-5">
+            <button type="button" class="hs-accordion-toggle" id="faq-b5" aria-expanded="false" aria-controls="faq-c5"><span class="n">05</span><span class="q">Can we bring a birthday cake?</span><span class="pm"><i class="fa-solid fa-plus"></i></span></button>
+            <div id="faq-c5" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300 hidden" role="region" aria-labelledby="faq-b5"><p>Yes. Tell us in the notes. We will keep it cool and bring it out with candles at the right moment.</p></div>
+          </div>
+          <div class="hs-accordion" id="faq-6">
+            <button type="button" class="hs-accordion-toggle" id="faq-b6" aria-expanded="false" aria-controls="faq-c6"><span class="n">06</span><span class="q">How big a group can you seat?</span><span class="pm"><i class="fa-solid fa-plus"></i></span></button>
+            <div id="faq-c6" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300 hidden" role="region" aria-labelledby="faq-b6"><p>Up to ten at the main tables and up to twenty on the terrace. For groups over ten, please call us.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMMON CTA ============ -->
+    <section class="cta">
+      <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&q=75&w=1800" alt="" loading="lazy" onerror="this.remove()">
+      <div class="wrap" data-aos="fade-up">
+        <p class="kicker center on-dark">Reservations and enquiries</p>
+        <h2 class="text-4xl sm:text-6xl max-w-3xl mx-auto mt-5 leading-tight">Hungry? There is always a seat at our table</h2>
+        <p class="lead mt-6 max-w-xl mx-auto text-white">Book ahead for Friday dinner, or call us and we will find you a spot.</p>
+        <div class="mt-10 flex flex-wrap gap-4 justify-center">
+          <a class="btn btn-pri" href="reservations.html">Book a table <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="btn btn-line" href="contact.html">Contact us</a>
+        </div>
+        <p class="mt-8 font-display text-2xl text-pri"><i class="fa-solid fa-phone mr-3 text-xl"></i>+880 1700 000000</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <a href="../index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+        <p class="mt-5 text-white/70 leading-relaxed max-w-xs">Slow curries, river fish and rice by the pot. Bengali home cooking in the heart of Dhanmondi since 2017.</p>
+        <div class="soc mt-6"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></div>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul class="space-y-3 list-none p-0 m-0">
+          <li><a class="fl" href="../index.html">Home</a></li><li><a class="fl" href="menu.html">Menu</a></li><li><a class="fl" href="about.html">About us</a></li>
+          <li><a class="fl" href="gallery.html">Gallery</a></li><li><a class="fl" href="blog.html">Blog</a></li><li><a class="fl" href="reservations.html">Reservations</a></li><li><a class="fl" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <ul class="space-y-3 list-none p-0 m-0 text-white/75">
+          <li class="flex justify-between gap-4"><span>Saturday to Thursday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 to 3:30 pm<br>7:00 to 11:00 pm</li>
+          <li class="flex justify-between gap-4 pt-1"><span>Friday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 pm to 11:00 pm</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="space-y-4 list-none p-0 m-0 text-white/75">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-pri mt-1.5"></i><span>House 12, Road 4<br>Dhanmondi, Dhaka 1205</span></li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-pri mt-1.5"></i><a class="fl" href="tel:+8801700000000">+880 1700 000000</a></li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-pri mt-1.5"></i><a class="fl" href="mailto:hello@saffrontable.example">hello@saffrontable.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="wrap py-6 flex flex-col sm:flex-row gap-3 justify-between items-center text-sm text-white/60">
+        <p>&copy; 2026 Saffron Table. All rights reserved.</p>
+        <p class="credit">Design and developed by <a href="#">WT Genious</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Preline JS (sliders, accordion, mobile menu). After npm install you can use ../node_modules/preline/dist/preline.js instead. -->
+  <script src="https://cdn.jsdelivr.net/npm/preline@2.5.1/dist/preline.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

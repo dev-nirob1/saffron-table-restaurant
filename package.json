@@ -1,0 +1,14 @@
+{
+  "name": "saffron-table",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saffron Table restaurant template (HTML, Tailwind CSS, Preline)",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/css/input.css -o ./assets/css/tailwind.css --watch",
+    "build": "tailwindcss -i ./assets/css/input.css -o ./assets/css/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "preline": "^2.5.1",
+    "tailwindcss": "^3.4.17"
+  }
+}

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | Saffron Table</title>
+  <meta name="description" content="Checkout page demo for the Saffron Table template.">
+  <meta name="theme-color" content="#2B1F18">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Fraunces (headings), Hanken Grotesk (text), Noto Sans Bengali (Bengali dish names), JetBrains Mono (prices) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons (Font Awesome) and scroll animations (AOS) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <!-- Tailwind. PREVIEW MODE uses the Play CDN (the next two lines).
+       When you switch to the Tailwind CLI (see README.md): delete those two lines and un-comment the compiled stylesheet below. -->
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+  <!-- <link rel="stylesheet" href="../assets/css/tailwind.css"> -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar">
+    <div class="wrap flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-2.5">
+      <p class="flex flex-wrap items-center gap-x-6 gap-y-1">
+        <a href="tel:+8801700000000"><i class="fa-solid fa-phone mr-2 text-pri"></i>+880 1700 000000</a>
+        <span class="hidden sm:inline"><i class="fa-regular fa-clock mr-2 text-pri"></i>Open daily from 12:00 pm to 11:00 pm</span>
+      </p>
+      <div class="soc"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <nav class="wrap flex flex-wrap items-center justify-between py-3.5" aria-label="Main">
+      <a href="../index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+
+      <div class="flex items-center gap-3 lg:hidden">
+        <a href="cart.html" class="cart-ic" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a>
+        <button type="button" class="hs-collapse-toggle icon-btn" id="nav-toggle" data-hs-collapse="#nav-menu" aria-controls="nav-menu" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+      </div>
+
+      <div id="nav-menu" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow lg:block lg:basis-auto lg:grow-0">
+        <ul class="flex flex-col py-4 lg:flex-row lg:items-center lg:py-0 list-none m-0 p-0">
+          <li><a class="nav-a" href="../index.html">Home</a></li>
+          <li><a class="nav-a" href="menu.html">Menu</a></li>
+          <li><a class="nav-a" href="about.html">About</a></li>
+          <li><a class="nav-a" href="gallery.html">Gallery</a></li>
+          <li><a class="nav-a" href="blog.html">Blog</a></li>
+          <li><a class="nav-a" href="reservations.html">Reservations</a></li>
+          <li class="hidden lg:block ml-3"><a href="cart.html" class="cart-ic is-active" aria-label="Cart, 3 items"><i class="fa-solid fa-bag-shopping"></i><span>3</span></a></li>
+          <li class="mt-4 lg:mt-0 lg:ml-4"><a class="btn btn-pri btn-sm w-full lg:w-auto" href="contact.html">Contact us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ PAGE BANNER ============ -->
+    <section class="banner">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=75&w=1800" alt="" onerror="this.remove()">
+      <div class="wrap">
+        <h1 class="text-5xl sm:text-6xl" data-aos="fade-up">Checkout</h1>
+        <p class="lead mt-5 max-w-xl mx-auto text-white" data-aos="fade-up" data-aos-delay="100">One last step. Tell us where to send your order and how you would like to pay.</p>
+        <ol class="crumbs" data-aos="fade-up" data-aos-delay="200"><li><a href="../index.html">Home</a></li><li aria-current="page">Checkout</li></ol>
+      </div>
+    </section>
+
+    <section class="sec sec-soft">
+      <form action="#" method="post" class="wrap grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7 space-y-8">
+          <div class="co-card" data-aos="fade-up">
+            <h2><span>1</span>Your details</h2>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div class="field"><label for="co-name">Full name</label><input id="co-name" name="name" type="text" placeholder="Your full name" autocomplete="name" required></div>
+              <div class="field"><label for="co-phone">Phone number</label><input id="co-phone" name="phone" type="tel" placeholder="01XXXXXXXXX" autocomplete="tel" required></div>
+            </div>
+            <div class="mt-5"><div class="field"><label for="co-email">Email address</label><input id="co-email" name="email" type="email" placeholder="you@example.com" autocomplete="email"></div></div>
+            <div class="grid sm:grid-cols-2 gap-5 mt-5">
+              <div class="field"><label for="co-area">Area</label><select id="co-area" name="area" required><option value="" disabled selected>Select your area</option><option>Dhanmondi</option><option>Mohammadpur</option><option>Gulshan</option><option>Banani</option><option>Uttara</option><option>Mirpur</option><option>Motijheel</option><option>Other area</option></select></div>
+              <div class="field"><label for="co-time">Delivery time</label><select id="co-time" name="time" required><option value="" disabled selected>Select a time</option><option>As soon as possible</option><option>In 1 hour</option><option>In 2 hours</option><option>Tonight, 8:00 pm</option></select></div>
+            </div>
+            <div class="mt-5"><div class="field"><label for="co-address">Full address</label><input id="co-address" name="address" type="text" placeholder="House, road and landmark" autocomplete="street-address" required></div></div>
+            <div class="mt-5"><div class="field"><label for="co-notes">Order notes</label><textarea id="co-notes" name="notes" rows="3" placeholder="Spice level, allergies or anything the rider should know"></textarea></div></div>
+          </div>
+
+          <div class="co-card" data-aos="fade-up">
+            <h2><span>2</span>How do you want it?</h2>
+            <div class="grid sm:grid-cols-3 gap-4">
+              <label class="opt"><input type="radio" name="type" value="delivery" checked><i class="fa-solid fa-motorcycle"></i><span><b>Delivery</b><small>To your door</small></span></label>
+              <label class="opt"><input type="radio" name="type" value="pickup"><i class="fa-solid fa-bag-shopping"></i><span><b>Pickup</b><small>Ready in 25 min</small></span></label>
+              <label class="opt"><input type="radio" name="type" value="dinein"><i class="fa-solid fa-utensils"></i><span><b>Dine in</b><small>Book a table</small></span></label>
+            </div>
+          </div>
+
+          <div class="co-card" data-aos="fade-up">
+            <h2><span>3</span>Payment method</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <label class="opt"><input type="radio" name="pay" value="cod" checked><i class="fa-solid fa-money-bill-wave"></i><span><b>Cash on delivery</b><small>Pay when it arrives</small></span></label>
+              <label class="opt"><input type="radio" name="pay" value="bkash"><i class="fa-solid fa-mobile-screen-button"></i><span><b>bKash</b><small>Mobile wallet</small></span></label>
+              <label class="opt"><input type="radio" name="pay" value="nagad"><i class="fa-solid fa-mobile-screen-button"></i><span><b>Nagad</b><small>Mobile wallet</small></span></label>
+              <label class="opt"><input type="radio" name="pay" value="card"><i class="fa-solid fa-credit-card"></i><span><b>Credit or debit card</b><small>Visa, Mastercard</small></span></label>
+            </div>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-5 co-card lg:sticky lg:top-28" data-aos="fade-left">
+          <h2>Your order</h2>
+          <ul class="list-none p-0 m-0 divide-y divide-[rgba(43,31,24,.1)]">
+            <li class="flex items-center gap-4 py-4"><span class="ph rounded-xl w-16 h-16 flex-none"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=75&w=160" alt="Shorshe ilish" loading="lazy" onerror="this.remove()"></span><span class="grow"><b class="block">Shorshe ilish</b><span class="text-sm text-mute">Qty 1</span></span><span class="font-bold whitespace-nowrap"><span class="mono">৳1,450</span></span></li>
+            <li class="flex items-center gap-4 py-4"><span class="ph rounded-xl w-16 h-16 flex-none"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&q=75&w=160" alt="Kacchi biryani" loading="lazy" onerror="this.remove()"></span><span class="grow"><b class="block">Kacchi biryani</b><span class="text-sm text-mute">Qty 1</span></span><span class="font-bold whitespace-nowrap"><span class="mono">৳650</span></span></li>
+            <li class="flex items-center gap-4 py-4"><span class="ph rounded-xl w-16 h-16 flex-none"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=75&w=160" alt="Mishti doi" loading="lazy" onerror="this.remove()"></span><span class="grow"><b class="block">Mishti doi</b><span class="text-sm text-mute">Qty 2</span></span><span class="font-bold whitespace-nowrap"><span class="mono">৳360</span></span></li>
+          </ul>
+          <div class="mt-4"><div class="sum-row"><span>Subtotal</span><b><span class="mono">৳2,460</span></b></div><div class="sum-row"><span>Delivery</span><b>Free</b></div><div class="sum-row"><span>VAT (5%)</span><b><span class="mono">৳123</span></b></div><div class="sum-row sum-total"><span>Total</span><span><span class="mono">৳2,583</span></span></div></div>
+          <label class="flex gap-3 items-start text-sm text-mute mt-6"><input type="checkbox" required class="mt-1 accent-[#9C6238]"><span>I agree to the terms and the delivery policy.</span></label>
+          <button type="submit" class="btn btn-pri w-full mt-6">Place order <i class="fa-solid fa-check"></i></button>
+          <a class="block text-center font-semibold mt-5 hover:text-pri" href="cart.html"><i class="fa-solid fa-arrow-left mr-2"></i>Back to cart</a>
+        </aside>
+      </form>
+    </section>
+
+    <!-- ============ COMMON CTA ============ -->
+    <section class="cta">
+      <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&q=75&w=1800" alt="" loading="lazy" onerror="this.remove()">
+      <div class="wrap" data-aos="fade-up">
+        <p class="kicker center on-dark">Reservations and enquiries</p>
+        <h2 class="text-4xl sm:text-6xl max-w-3xl mx-auto mt-5 leading-tight">Hungry? There is always a seat at our table</h2>
+        <p class="lead mt-6 max-w-xl mx-auto text-white">Book ahead for Friday dinner, or call us and we will find you a spot.</p>
+        <div class="mt-10 flex flex-wrap gap-4 justify-center">
+          <a class="btn btn-pri" href="reservations.html">Book a table <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="btn btn-line" href="contact.html">Contact us</a>
+        </div>
+        <p class="mt-8 font-display text-2xl text-pri"><i class="fa-solid fa-phone mr-3 text-xl"></i>+880 1700 000000</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap py-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <a href="../index.html" class="logo"><span class="logo-mark"><i class="fa-solid fa-bowl-rice"></i></span><span><b>Saffron Table</b><small>Bengali kitchen</small></span></a>
+        <p class="mt-5 text-white/70 leading-relaxed max-w-xs">Slow curries, river fish and rice by the pot. Bengali home cooking in the heart of Dhanmondi since 2017.</p>
+        <div class="soc mt-6"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a></div>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <ul class="space-y-3 list-none p-0 m-0">
+          <li><a class="fl" href="../index.html">Home</a></li><li><a class="fl" href="menu.html">Menu</a></li><li><a class="fl" href="about.html">About us</a></li>
+          <li><a class="fl" href="gallery.html">Gallery</a></li><li><a class="fl" href="blog.html">Blog</a></li><li><a class="fl" href="reservations.html">Reservations</a></li><li><a class="fl" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <ul class="space-y-3 list-none p-0 m-0 text-white/75">
+          <li class="flex justify-between gap-4"><span>Saturday to Thursday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 to 3:30 pm<br>7:00 to 11:00 pm</li>
+          <li class="flex justify-between gap-4 pt-1"><span>Friday</span></li>
+          <li class="text-pri font-semibold -mt-1">12:00 pm to 11:00 pm</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="space-y-4 list-none p-0 m-0 text-white/75">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-pri mt-1.5"></i><span>House 12, Road 4<br>Dhanmondi, Dhaka 1205</span></li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-pri mt-1.5"></i><a class="fl" href="tel:+8801700000000">+880 1700 000000</a></li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-pri mt-1.5"></i><a class="fl" href="mailto:hello@saffrontable.example">hello@saffrontable.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="wrap py-6 flex flex-col sm:flex-row gap-3 justify-between items-center text-sm text-white/60">
+        <p>&copy; 2026 Saffron Table. All rights reserved.</p>
+        <p class="credit">Design and developed by <a href="#">WT Genious</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Preline JS (sliders, accordion, mobile menu). After npm install you can use ../node_modules/preline/dist/preline.js instead. -->
+  <script src="https://cdn.jsdelivr.net/npm/preline@2.5.1/dist/preline.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
